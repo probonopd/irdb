@@ -1,0 +1,16 @@
+functionname,protocol,device,subdevice,function
+DOWN,nec1,3,-1,1
+MUTE,nec1,3,-1,2
+F+,nec1,3,-1,5
+F-,nec1,3,-1,7
+RIGHT,nec1,3,-1,8
+UP,nec1,3,-1,9
+LEFT,nec1,3,-1,10
+OK,nec1,3,-1,11
+BACK,nec1,3,-1,13
+VOLUME+,nec1,3,-1,17
+VOLUME-,nec1,3,-1,21
+MOUSE,nec1,3,-1,25
+POWER,nec1,3,-1,29
+MENU,nec1,3,-1,30
+HOME,nec1,3,-1,31
