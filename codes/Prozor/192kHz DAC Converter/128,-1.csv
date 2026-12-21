@@ -1,0 +1,8 @@
+functionname,protocol,device,subdevice,function
+vol_up,NEC1,128,-1,2
+vol_down,NEC1,128,-1,8
+mute,NEC1,128,-1,26
+power_off,NEC1,128,-1,30
+power_on,NEC1,128,-1,18
+coaxial,NEC1,128,-1,31
+toslink,NEC1,128,-1,10
